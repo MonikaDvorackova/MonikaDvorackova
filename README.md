@@ -17,7 +17,7 @@ Python · PyTorch · Rust · ML systems
 | [Agent Reliability Bench](https://github.com/MonikaDvorackova/agent-reliability-bench) | Deterministic reference benchmark for tool-trace protocol adherence, with reproducible batch reports. |
 | [Formal AI Verification](https://github.com/MonikaDvorackova/formal-ai-verification) | Rust policy predicates and SMT counterexample checks over a bounded Boolean model. |
 | [World Model Planner](https://github.com/MonikaDvorackova/world-model-planner) | Rust prototype of cross-entropy planning over a replaceable dynamics surrogate; not yet validated in a real environment. |
-| [Latent Dynamics Bench](https://github.com/MonikaDvorackova/latent-dynamics-bench) | Multi-seed linear rollout benchmark against a persistence baseline; a reference implementation, not a neural latent model. |
+| [Latent Dynamics Bench](https://github.com/MonikaDvorackova/latent-dynamics-bench) | Multi-seed linear rollout benchmark against a persistence baseline, with [400-cell reproducibility matrix and raw results](https://github.com/MonikaDvorackova/latent-dynamics-bench/tree/main/results); a synthetic reference, not a neural latent model. |
 
 The smaller repositories are scoped research prototypes, not production systems or independently validated research results. AIGov Core and the world-model research are separate tracks.
 
