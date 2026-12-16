@@ -1,38 +1,45 @@
 # Monika Dvořáčková
 
-**Senior AI/ML Engineer · AI Governance Runtime · Model Evaluation · World Models**
+**AI/ML Engineer · Research Engineering · World Models · Agent Evaluation · AI Safety**
 
-I design and implement systems that make ML decisions inspectable: policy enforcement at runtime, evidence provenance, deterministic evaluation, and model-behavior analysis.
+I build ML systems and experimental infrastructure for understanding, evaluating and controlling model and agent behaviour. My work spans learned dynamics, reproducible evaluation, runtime policy enforcement and evidence integrity.
 
-## Governance runtime
+Python · PyTorch · Rust · ML systems
 
-- **[AIGov Core](https://github.com/AIGovDev/aigov-core)** — open-source Rust audit runtime with a Python SDK and CLI. It applies policy at evidence ingest, derives `VALID / INVALID / BLOCKED` from ledger state, and supports hash-chain verification and offline audit-export checks. Start with the [runtime quickstart](https://github.com/AIGovDev/aigov-core/blob/main/docs/quickstart-runtime.md), [architecture and data flow](https://github.com/AIGovDev/aigov-core/blob/main/ARCHITECTURE.md), and [release verification checklist](https://github.com/AIGovDev/aigov-core/blob/main/docs/releases/release-checklist.md).
-- **Compliance Engine** — separate private implementation for policy-gated governance workflows; its source is not public.
+[Website](https://monikadvorackova.net) · [ORCID](https://orcid.org/0009-0009-0879-1605) · [Hugging Face](https://huggingface.co/MonikaDvorackova)
 
-## How governance and world models connect
+## Selected work
 
-These are separate engineering and research tracks, not one integrated product. The common question is whether a system’s conclusions can be traced to the evidence, policy, model, and evaluation conditions that produced them. AIGov Core addresses evidence and policy decisions; the world-model projects examine rollout error, counterfactual interventions, and disagreement between predicted and environment outcomes.
-
-## Selected engineering work
-
-| Project | Scope and maturity |
+| Project | Contribution and scope |
 | --- | --- |
-| [Agent Reliability Bench](https://github.com/MonikaDvorackova/agent-reliability-bench) | Deterministic tool-trace protocol evaluation with batch reports; a reference benchmark, not a live-agent reliability certification. |
-| [Formal AI Verification](https://github.com/MonikaDvorackova/formal-ai-verification) | Rust policy predicates and SMT counterexample checks; proofs are limited to the supplied Boolean model. |
-| [Latent Dynamics Bench](https://github.com/MonikaDvorackova/latent-dynamics-bench) | Multi-seed ridge-linear rollout benchmark with persistence baseline and per-seed RMSE; no neural latent encoder or real-world validation. |
-| [Model-Based Evaluation Suite](https://github.com/MonikaDvorackova/model-based-eval-suite) | Multi-seed predicted/actual return and transition-error report; can emit an AIGov Core evaluation event. Synthetic policies and dynamics only. |
-| [Causal ML Benchmarks](https://github.com/MonikaDvorackova/causal-ml-benchmarks) | Stratified backdoor adjustment on synthetic data; assumptions are documented in the repository. |
-| [ML Systems Engineering](https://github.com/MonikaDvorackova/ml-systems-engineering) | C++ reference GEMM and illustrative microbenchmark; not a BLAS performance claim. |
+| [AIGov Core](https://github.com/AIGovDev/aigov-core) | Open-source Rust audit runtime and Python SDK: policy-gated evidence, hash-chain verification and offline audit exports. [Architecture](https://github.com/AIGovDev/aigov-core/blob/main/ARCHITECTURE.md) |
+| [WorldConsistMem](https://github.com/MonikaDvorackova/worldconsistmem-experiments) | Experimental infrastructure for cross-query consistency in evolving synthetic worlds: frozen benchmark data, symbolic baselines, pilot results and evaluation scripts. |
+| [Agent Reliability Bench](https://github.com/MonikaDvorackova/agent-reliability-bench) | Deterministic reference benchmark for tool-trace protocol adherence, with reproducible batch reports. |
+| [Formal AI Verification](https://github.com/MonikaDvorackova/formal-ai-verification) | Rust policy predicates and SMT counterexample checks over a bounded Boolean model. |
+| [World Model Planner](https://github.com/MonikaDvorackova/world-model-planner) | Rust prototype of cross-entropy planning over a replaceable dynamics surrogate; not yet validated in a real environment. |
+| [Latent Dynamics Bench](https://github.com/MonikaDvorackova/latent-dynamics-bench) | Multi-seed linear rollout benchmark against a persistence baseline; a reference implementation, not a neural latent model. |
 
-The smaller research repositories are deliberately scoped reference implementations. Their READMEs state what each example tests, how to run it, and what it does not establish; they are not presented as production-certified systems or peer-reviewed results.
+The smaller repositories are scoped research prototypes, not production systems or independently validated research results. AIGov Core and the world-model research are separate tracks.
 
-## Selected open-source contributions
+## Research & publications
 
-- **[Matplotlib #32575](https://github.com/matplotlib/matplotlib/pull/32575)** — merged fix for non-finite tick locations in `FixedLocator`.
-- **[CPython #160980](https://github.com/python/cpython/pull/160980)** — open contribution adding PathLike support to `fnmatch.filter()` and `filterfalse()`.
-- **[SciPy #26592](https://github.com/scipy/scipy/pull/26592)** — open documentation contribution clarifying DIA sparse-format indexing.
-- **[neuralforecast #1734](https://github.com/Nixtla/neuralforecast/pull/1734)** — open fix for zero and near-zero affine weights in RevIN denormalization.
+- [Research workspace](https://github.com/MonikaDvorackova/research) — research notes, implementations and publication materials.
+- [The Preservation Gap in the AI Stack](https://www.oreilly.com/people/monika-dvorackova/) — O’Reilly Radar, 2026.
+- *What Decision Traces Establish in AI Moral-Reasoning Evaluation: A Claim–Evidence Taxonomy* — MERe AI 2026 workshop.
+- [WorldConsistMem experimental handoff](https://github.com/MonikaDvorackova/worldconsistmem-experiments) — reproducibility materials and pilot study, not a claim of peer-reviewed acceptance.
 
-## Research and writing
+## Selected merged open-source contributions
 
-My interests include AI governance engineering, reliable ML systems, and evaluation of learned dynamics. For publications and background, see my [website](https://monikadvorackova.net).
+| Project | Change |
+| --- | --- |
+| [Hugging Face Transformers #50950](https://github.com/huggingface/transformers/pull/50950) | UMT5 decoder scaling for untied checkpoints |
+| [LLVM/MLIR #240111](https://github.com/llvm/llvm-project/pull/240111) | Missing ifunc resolver symbol handling |
+| [CPython #160980](https://github.com/python/cpython/pull/160980) | Path-like objects in fnmatch filters |
+| [NeuralForecast #1731](https://github.com/Nixtla/neuralforecast/pull/1731) | Multi-quantile loss normalization |
+| [NeuralForecast #1734](https://github.com/Nixtla/neuralforecast/pull/1734) | RevIN denormalization stability |
+| [Matplotlib #32575](https://github.com/matplotlib/matplotlib/pull/32575) | Non-finite tick handling |
+| [Hugging Face Hub #5287](https://github.com/huggingface/huggingface_hub/pull/5287) | Reject write modes in streaming files |
+
+## Reproduce the work
+
+Start with the individual repositories' README, tests and documented experiments. See the [portfolio index](PORTFOLIO.md) for additional benchmarks, reference implementations and current limitations.
