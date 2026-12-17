@@ -14,8 +14,8 @@ Python · PyTorch · Rust · MuJoCo · ML systems
 
 | Project | What to inspect |
 | --- | --- |
-| [World Models Lab](https://github.com/MonikaDvorackova/world-models-lab) | System identification, learned dynamics and selective adaptation under actuator shifts in MuJoCo. [Results and raw data](https://github.com/MonikaDvorackova/world-models-lab/tree/main/results/selective_adaptation) · [Replication guide](https://github.com/MonikaDvorackova/world-models-lab/blob/main/RESEARCH.md) |
-| [WorldConsistMem](https://github.com/MonikaDvorackova/worldconsistmem-experiments) | Cross-query consistency benchmark for evolving synthetic worlds. Frozen data, symbolic baselines, pilot outputs and evaluation scripts. [Replication guide](https://github.com/MonikaDvorackova/worldconsistmem-experiments/blob/main/RESEARCH.md) |
+| [World Models Lab](https://github.com/MonikaDvorackova/world-models-lab) | System identification, learned dynamics and selective adaptation under actuator shifts in MuJoCo. [Results and raw data](https://github.com/MonikaDvorackova/world-models-lab/tree/main/results/selective_adaptation) · [Replication guide](https://github.com/MonikaDvorackova/world-models-lab/blob/main/RESEARCH.md) · [Research release](https://github.com/MonikaDvorackova/world-models-lab/releases/tag/v0.1.0-research.1) |
+| [WorldConsistMem](https://github.com/MonikaDvorackova/worldconsistmem-experiments) | Cross-query consistency benchmark for evolving synthetic worlds. Frozen data, symbolic baselines, pilot outputs and evaluation scripts. [Replication guide](https://github.com/MonikaDvorackova/worldconsistmem-experiments/blob/main/RESEARCH.md) · [Benchmark release](https://github.com/MonikaDvorackova/worldconsistmem-experiments/releases/tag/v0.1.0-benchmark.1) · [Dataset](https://huggingface.co/datasets/MonikaDvorackova/WorldConsistMem) |
 | [AIGov Core](https://github.com/AIGovDev/aigov-core) | Open-source Rust audit runtime and Python SDK with hash-linked evidence, ledger-derived verdicts and offline verification. [Architecture](https://github.com/AIGovDev/aigov-core/blob/main/ARCHITECTURE.md) · [Interactive evidence viewer](https://huggingface.co/spaces/MonikaDvorackova/aigov-core-evidence-viewer) |
 | [Agent Reliability Bench](https://github.com/MonikaDvorackova/agent-reliability-bench) | Deterministic tool-trace protocol evaluation. [Browser demo](https://monikadvorackova.github.io/agent-reliability-bench/) |
 | [Formal AI Verification](https://github.com/MonikaDvorackova/formal-ai-verification) | Rust predicates and Z3 counterexample checks over bounded Boolean policy models. |
@@ -51,6 +51,9 @@ Additional merged documentation contributions: [SciPy](https://github.com/scipy/
 - *What Decision Traces Establish in AI Moral-Reasoning Evaluation: A Claim–Evidence Taxonomy* — MERe AI 2026 workshop.
 
 ## Reproduce or collaborate
+
+- [WorldConsistMem: public independent evaluation discussion](https://huggingface.co/datasets/MonikaDvorackova/WorldConsistMem/discussions/1)
+- [AIGov Core: evidence verification and integration feedback](https://huggingface.co/spaces/MonikaDvorackova/aigov-core-evidence-viewer/discussions/1)
 
 For an independent replication, start with the [WorldConsistMem CPU smoke test](https://github.com/MonikaDvorackova/worldconsistmem-experiments/blob/main/RESEARCH.md) or the [World Models Lab research guide](https://github.com/MonikaDvorackova/world-models-lab/blob/main/RESEARCH.md). For runtime engineering, try the [AIGov Core quickstart](https://github.com/AIGovDev/aigov-core#try-it-locally).
 
