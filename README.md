@@ -8,6 +8,12 @@ Python · PyTorch · Rust · MuJoCo · ML systems
 
 [Website](https://monikadvorackova.net) · [ORCID](https://orcid.org/0009-0009-0879-1605) · [Hugging Face](https://huggingface.co/MonikaDvorackova) · [Full portfolio](PORTFOLIO.md)
 
+## Research question
+
+**How can we verify that an AI agent actually carried out an approved action?**
+
+[Run the Prefect example](https://github.com/AIGovDev/aigov-core/tree/3ce50ecd1795035a107bd431f33154afa476da66/examples/integrations/prefect). In one synthetic run, a simulated reviewer approved the ticket update and the task reported success, but a separate read-only query found no change. An unavailable observation produced `UNKNOWN`, not a pass. [Recorded results](https://github.com/AIGovDev/aigov-core/blob/3ce50ecd1795035a107bd431f33154afa476da66/examples/integrations/prefect/smoke-results.jsonl). Tested locally; independent replication has not been reported. [Reproduce it and share your result](https://github.com/PrefectHQ/prefect/discussions/24486).
+
 ## Selected work
 
 ### Research engineering projects
