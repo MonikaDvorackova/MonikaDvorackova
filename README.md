@@ -6,17 +6,36 @@ I build and evaluate ML systems, with two main research tracks: **world models a
 
 Python · PyTorch · Rust · MuJoCo · ML systems
 
+**Start here:** [Run a CPU-only consistency benchmark](https://github.com/MonikaDvorackova/worldconsistmem-experiments#public-reproducibility-check) · [Inspect AI-agent evidence in your browser](https://huggingface.co/spaces/MonikaDvorackova/aigov-core-evidence-viewer)
+
 [Website](https://monikadvorackova.net) · [ORCID](https://orcid.org/0009-0009-0879-1605) · [Hugging Face](https://huggingface.co/MonikaDvorackova) · [Full portfolio](PORTFOLIO.md)
 
-## Research question
+## Open-source contributions
 
-**How can we verify that an AI agent actually carried out an approved action?**
+Selected **merged upstream pull requests** (implementation fixes and regression tests):
+
+| Project | Contribution |
+| --- | --- |
+| [Hugging Face Transformers #50950](https://github.com/huggingface/transformers/pull/50950) | UMT5 decoder scaling for untied checkpoints |
+| [LLVM/MLIR #240111](https://github.com/llvm/llvm-project/pull/240111) | Missing ifunc resolver symbol handling |
+| [CPython #160980](https://github.com/python/cpython/pull/160980) | Path-like objects in fnmatch filters |
+| [NeuralForecast #1731](https://github.com/Nixtla/neuralforecast/pull/1731) · [#1734](https://github.com/Nixtla/neuralforecast/pull/1734) | Multi-quantile loss normalization; RevIN denormalization stability |
+| [Matplotlib #32575](https://github.com/matplotlib/matplotlib/pull/32575) | Non-finite tick handling |
+| [Hugging Face Hub #5287](https://github.com/huggingface/huggingface_hub/pull/5287) | Reject write modes in streaming files |
+
+The [RevIN fix](https://github.com/Nixtla/neuralforecast/pull/1734) also includes independent maintainer-side validation across three forecasting architectures, as documented in the PR.
+
+Additional merged documentation contributions: [SciPy](https://github.com/scipy/scipy/pull/26592), [pandas](https://github.com/pandas-dev/pandas/pull/71798), [scikit-image](https://github.com/scikit-image/scikit-image/pull/8389).
+
+[Browse merged upstream PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AMonikaDvorackova+-user%3AMonikaDvorackova+-org%3AAIGovDev&type=pullrequests)
+
+## Reproducible demos
+
+**Agent reliability: does an approved action actually change external state?**
 
 [Run the Prefect example](https://github.com/AIGovDev/aigov-core/tree/3ce50ecd1795035a107bd431f33154afa476da66/examples/integrations/prefect). In one synthetic run, a simulated reviewer approved the ticket update and the task reported success, but a separate read-only query found no change. An unavailable observation produced `UNKNOWN`, not a pass. [Recorded results](https://github.com/AIGovDev/aigov-core/blob/3ce50ecd1795035a107bd431f33154afa476da66/examples/integrations/prefect/smoke-results.jsonl). Tested locally; independent replication has not been reported. [Reproduce it and share your result](https://github.com/PrefectHQ/prefect/discussions/24486).
 
-## Selected work
-
-### Research engineering projects
+## Selected research projects
 
 | Project | What to inspect |
 | --- | --- |
@@ -32,23 +51,6 @@ Python · PyTorch · Rust · MuJoCo · ML systems
 - **Selective adaptation:** In a controlled two-joint MuJoCo task, macro action accuracy at horizon 15 was 94.98% with selective adaptation, 93.91% with always-adapt and 79.42% with fixed nominal dynamics. Three training seeds, 100 matched contexts per regime and disjoint calibration/test seeds. [Protocol](https://github.com/MonikaDvorackova/world-models-lab/blob/main/protocols/selective_adaptation.md) · [Raw report](https://github.com/MonikaDvorackova/world-models-lab/blob/main/results/selective_adaptation/report.json). Gains are task-specific; the selective method does not win in every regime and has not been validated on physical robots.
 - **Consistency evaluation:** WorldConsistMem's symbolic pilot covers 102 worlds, 1,088 bundles and 7,140 queries. The reproducible public smoke test runs without a GPU, API key or private artifacts. [Pilot scope and replication instructions](https://github.com/MonikaDvorackova/worldconsistmem-experiments/blob/main/RESEARCH.md). These are pilot scales, not a final study.
 - **Agent authorization:** The Core-backed smolagents demonstration exercises approval, argument binding, execution receipts and replay refusal through registered tool wrappers using a synthetic performer and a scripted model. [Reproduce the recorded run and verify the evidence](https://github.com/AIGovDev/aigov-core/blob/main/examples/integrations/huggingface/README.md#reproducible-smolagents-trusted-execution-demonstration). This is not universal interception of agent actions or proof of legal compliance.
-
-## Open-source contributions
-
-Selected **merged upstream pull requests**:
-
-| Project | Contribution |
-| --- | --- |
-| [Hugging Face Transformers #50950](https://github.com/huggingface/transformers/pull/50950) | UMT5 decoder scaling for untied checkpoints |
-| [LLVM/MLIR #240111](https://github.com/llvm/llvm-project/pull/240111) | Missing ifunc resolver symbol handling |
-| [CPython #160980](https://github.com/python/cpython/pull/160980) | Path-like objects in fnmatch filters |
-| [NeuralForecast #1731](https://github.com/Nixtla/neuralforecast/pull/1731) · [#1734](https://github.com/Nixtla/neuralforecast/pull/1734) | Multi-quantile loss normalization; RevIN denormalization stability |
-| [Matplotlib #32575](https://github.com/matplotlib/matplotlib/pull/32575) | Non-finite tick handling |
-| [Hugging Face Hub #5287](https://github.com/huggingface/huggingface_hub/pull/5287) | Reject write modes in streaming files |
-
-Additional merged documentation contributions: [SciPy](https://github.com/scipy/scipy/pull/26592), [pandas](https://github.com/pandas-dev/pandas/pull/71798), [scikit-image](https://github.com/scikit-image/scikit-image/pull/8389).
-
-[Browse merged upstream PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AMonikaDvorackova+-user%3AMonikaDvorackova+-org%3AAIGovDev&type=pullrequests)
 
 ## Research & publications
 
