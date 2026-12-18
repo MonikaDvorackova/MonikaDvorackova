@@ -8,6 +8,8 @@ Python · PyTorch · Rust · MuJoCo · ML systems
 
 **Start here:** [Run a CPU-only consistency benchmark](https://github.com/MonikaDvorackova/worldconsistmem-experiments#public-reproducibility-check) · [Inspect AI-agent evidence in your browser](https://huggingface.co/spaces/MonikaDvorackova/aigov-core-evidence-viewer)
 
+**Free course:** [AI Agent Reliability from Scratch](https://github.com/MonikaDvorackova/ai-agent-reliability-from-scratch#start-here). Seven runnable Python labs on checking tool effects, safe retries, partial completion, and evaluation. No keys or GPU.
+
 [Website](https://monikadvorackova.net) · [ORCID](https://orcid.org/0009-0009-0879-1605) · [Hugging Face](https://huggingface.co/MonikaDvorackova) · [Full portfolio](PORTFOLIO.md)
 
 ## Open-source contributions
