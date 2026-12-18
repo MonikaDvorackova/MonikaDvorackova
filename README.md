@@ -23,7 +23,7 @@ Selected **merged upstream pull requests** (implementation fixes and regression 
 | [Matplotlib #32575](https://github.com/matplotlib/matplotlib/pull/32575) | Non-finite tick handling |
 | [Hugging Face Hub #5287](https://github.com/huggingface/huggingface_hub/pull/5287) | Reject write modes in streaming files |
 
-The [RevIN fix](https://github.com/Nixtla/neuralforecast/pull/1734) also includes independent maintainer-side validation across three forecasting architectures, as documented in the PR.
+The [RevIN fix](https://github.com/Nixtla/neuralforecast/pull/1734) also includes independent validation across three forecasting architectures, as documented in the PR.
 
 Additional merged documentation contributions: [SciPy](https://github.com/scipy/scipy/pull/26592), [pandas](https://github.com/pandas-dev/pandas/pull/71798), [scikit-image](https://github.com/scikit-image/scikit-image/pull/8389).
 
