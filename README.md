@@ -12,6 +12,23 @@ Python · PyTorch · Rust · MuJoCo · ML systems
 
 [Website](https://monikadvorackova.net) · [ORCID](https://orcid.org/0009-0009-0879-1605) · [Hugging Face](https://huggingface.co/MonikaDvorackova) · [Full portfolio](PORTFOLIO.md)
 
+## Selected projects
+
+| Project | What to inspect |
+| --- | --- |
+| [World Models Lab](https://github.com/MonikaDvorackova/world-models-lab) | System identification, learned dynamics and selective adaptation under actuator shifts in MuJoCo. [Results and raw data](https://github.com/MonikaDvorackova/world-models-lab/tree/main/results/selective_adaptation) · [Replication guide](https://github.com/MonikaDvorackova/world-models-lab/blob/main/RESEARCH.md) · [Research release](https://github.com/MonikaDvorackova/world-models-lab/releases/tag/v0.1.0-research.1) |
+| [WorldConsistMem](https://github.com/MonikaDvorackova/worldconsistmem-experiments) | Cross-query consistency benchmark for evolving synthetic worlds. Frozen data, symbolic baselines, pilot outputs and evaluation scripts. [Replication guide](https://github.com/MonikaDvorackova/worldconsistmem-experiments/blob/main/RESEARCH.md) · [Benchmark release](https://github.com/MonikaDvorackova/worldconsistmem-experiments/releases/tag/v0.1.0-benchmark.1) · [Dataset](https://huggingface.co/datasets/MonikaDvorackova/WorldConsistMem) |
+| [AIGov Core](https://github.com/AIGovDev/aigov-core) | Open-source Rust audit runtime and Python SDK with hash-linked evidence, ledger-derived verdicts and offline verification. [Architecture](https://github.com/AIGovDev/aigov-core/blob/main/ARCHITECTURE.md) · [Interactive evidence viewer](https://huggingface.co/spaces/MonikaDvorackova/aigov-core-evidence-viewer) |
+| [Static Agent Verification](https://github.com/MonikaDvorackova/static-agent-verification-experiment) | Scoped AST-based analysis of agent authorization and data flows; comparisons with Pysa and CodeQL, with explicit UNKNOWN outcomes. |
+| [AI Agent Reliability from Scratch](https://github.com/MonikaDvorackova/ai-agent-reliability-from-scratch) | Seven runnable, dependency-free educational labs on authorization, execution and state verification. |
+| [Latent Dynamics Bench](https://github.com/MonikaDvorackova/latent-dynamics-bench) | Synthetic linear rollout reference against persistence. [400-cell benchmark matrix](https://github.com/MonikaDvorackova/latent-dynamics-bench/tree/main/results) |
+
+### Selected experimental evidence
+
+- **Selective adaptation:** In a controlled two-joint MuJoCo task, macro action accuracy at horizon 15 was 94.98% with selective adaptation, 93.91% with always-adapt and 79.42% with fixed nominal dynamics. Three training seeds, 100 matched contexts per regime and disjoint calibration/test seeds. [Protocol](https://github.com/MonikaDvorackova/world-models-lab/blob/main/protocols/selective_adaptation.md) · [Raw report](https://github.com/MonikaDvorackova/world-models-lab/blob/main/results/selective_adaptation/report.json). Gains are task-specific; the selective method does not win in every regime and has not been validated on physical robots.
+- **Consistency evaluation:** WorldConsistMem's symbolic pilot covers 102 worlds, 1,088 bundles and 7,140 queries. The reproducible public smoke test runs without a GPU, API key or private artifacts. [Pilot scope and replication instructions](https://github.com/MonikaDvorackova/worldconsistmem-experiments/blob/main/RESEARCH.md). These are pilot scales, not a final study.
+- **Agent authorization:** The Core-backed smolagents demonstration exercises approval, argument binding, execution receipts and replay refusal through registered tool wrappers using a synthetic performer and a scripted model. [Reproduce the recorded run and verify the evidence](https://github.com/AIGovDev/aigov-core/blob/main/examples/integrations/huggingface/README.md#reproducible-smolagents-trusted-execution-demonstration). This is not universal interception of agent actions or proof of legal compliance.
+
 ## Open-source contributions
 
 Selected **merged upstream pull requests** (implementation fixes and regression tests):
@@ -36,23 +53,6 @@ Additional merged documentation contributions: [SciPy](https://github.com/scipy/
 **Agent reliability: does an approved action actually change external state?**
 
 [Run the Prefect example](https://github.com/AIGovDev/aigov-core/tree/3ce50ecd1795035a107bd431f33154afa476da66/examples/integrations/prefect). In one synthetic run, a simulated reviewer approved the ticket update and the task reported success, but a separate read-only query found no change. An unavailable observation produced `UNKNOWN`, not a pass. [Recorded results](https://github.com/AIGovDev/aigov-core/blob/3ce50ecd1795035a107bd431f33154afa476da66/examples/integrations/prefect/smoke-results.jsonl). Tested locally; independent replication has not been reported. [Reproduce it and share your result](https://github.com/PrefectHQ/prefect/discussions/24486).
-
-## Selected research projects
-
-| Project | What to inspect |
-| --- | --- |
-| [World Models Lab](https://github.com/MonikaDvorackova/world-models-lab) | System identification, learned dynamics and selective adaptation under actuator shifts in MuJoCo. [Results and raw data](https://github.com/MonikaDvorackova/world-models-lab/tree/main/results/selective_adaptation) · [Replication guide](https://github.com/MonikaDvorackova/world-models-lab/blob/main/RESEARCH.md) · [Research release](https://github.com/MonikaDvorackova/world-models-lab/releases/tag/v0.1.0-research.1) |
-| [WorldConsistMem](https://github.com/MonikaDvorackova/worldconsistmem-experiments) | Cross-query consistency benchmark for evolving synthetic worlds. Frozen data, symbolic baselines, pilot outputs and evaluation scripts. [Replication guide](https://github.com/MonikaDvorackova/worldconsistmem-experiments/blob/main/RESEARCH.md) · [Benchmark release](https://github.com/MonikaDvorackova/worldconsistmem-experiments/releases/tag/v0.1.0-benchmark.1) · [Dataset](https://huggingface.co/datasets/MonikaDvorackova/WorldConsistMem) |
-| [AIGov Core](https://github.com/AIGovDev/aigov-core) | Open-source Rust audit runtime and Python SDK with hash-linked evidence, ledger-derived verdicts and offline verification. [Architecture](https://github.com/AIGovDev/aigov-core/blob/main/ARCHITECTURE.md) · [Interactive evidence viewer](https://huggingface.co/spaces/MonikaDvorackova/aigov-core-evidence-viewer) |
-| [Agent Reliability Bench](https://github.com/MonikaDvorackova/agent-reliability-bench) | Deterministic tool-trace protocol evaluation. [Browser demo](https://monikadvorackova.github.io/agent-reliability-bench/) |
-| [Formal AI Verification](https://github.com/MonikaDvorackova/formal-ai-verification) | Rust predicates and Z3 counterexample checks over bounded Boolean policy models. |
-| [Latent Dynamics Bench](https://github.com/MonikaDvorackova/latent-dynamics-bench) | Synthetic linear rollout reference against persistence. [400-cell benchmark matrix](https://github.com/MonikaDvorackova/latent-dynamics-bench/tree/main/results) |
-
-### Selected experimental evidence
-
-- **Selective adaptation:** In a controlled two-joint MuJoCo task, macro action accuracy at horizon 15 was 94.98% with selective adaptation, 93.91% with always-adapt and 79.42% with fixed nominal dynamics. Three training seeds, 100 matched contexts per regime and disjoint calibration/test seeds. [Protocol](https://github.com/MonikaDvorackova/world-models-lab/blob/main/protocols/selective_adaptation.md) · [Raw report](https://github.com/MonikaDvorackova/world-models-lab/blob/main/results/selective_adaptation/report.json). Gains are task-specific; the selective method does not win in every regime and has not been validated on physical robots.
-- **Consistency evaluation:** WorldConsistMem's symbolic pilot covers 102 worlds, 1,088 bundles and 7,140 queries. The reproducible public smoke test runs without a GPU, API key or private artifacts. [Pilot scope and replication instructions](https://github.com/MonikaDvorackova/worldconsistmem-experiments/blob/main/RESEARCH.md). These are pilot scales, not a final study.
-- **Agent authorization:** The Core-backed smolagents demonstration exercises approval, argument binding, execution receipts and replay refusal through registered tool wrappers using a synthetic performer and a scripted model. [Reproduce the recorded run and verify the evidence](https://github.com/AIGovDev/aigov-core/blob/main/examples/integrations/huggingface/README.md#reproducible-smolagents-trusted-execution-demonstration). This is not universal interception of agent actions or proof of legal compliance.
 
 ## Research & publications
 
