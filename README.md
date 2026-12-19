@@ -70,3 +70,8 @@ For an independent replication, start with the [WorldConsistMem CPU smoke test](
 Reproducible bug reports, independent validation, negative results and focused research collaborations are welcome. Please include the tested revision, environment, commands, observed results and limitations.
 
 The [portfolio index](PORTFOLIO.md) groups the supporting implementations by research track. Smaller repositories are scoped prototypes, not production systems or independently validated research results. AIGov Core and world-model research are separate tracks.
+
+
+## Engineering prototype collection
+
+[Browse the engineering prototype index](ENGINEERING.md) — AI governance, ML evaluation and reliability, and world-model dynamics. Includes live CI status and links to independently versioned source repositories.
