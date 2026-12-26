@@ -75,8 +75,8 @@ See [research](https://github.com/MonikaDvorackova/research) and the [personal w
 ## Publication links and status
 
 - [O’Reilly Radar author page](https://www.oreilly.com/people/monika-dvorackova/) — The Preservation Gap in the AI Stack.
-- What Decision Traces Establish in AI Moral-Reasoning Evaluation: A Claim–Evidence Taxonomy — MERe AI 2026 workshop contribution. See [research workspace](https://github.com/MonikaDvorackova/research) for research materials.
+- What Decision Traces Establish in AI Moral-Reasoning Evaluation: A Claim–Evidence Taxonomy — [MERe AI 2026 accepted workshop paper](https://www.mere-ai-workshop.com/2026/accepted-papers/dvorackova-taxonomy). See [research workspace](https://github.com/MonikaDvorackova/research) for research materials.
 
 ## Independent replication
 
-The [MuJoCo selective-adaptation study](https://github.com/MonikaDvorackova/world-models-lab/blob/main/protocols/selective_adaptation.md) invites replication on held-out dynamics. Use the [research guide](https://github.com/MonikaDvorackova/world-models-lab/blob/main/RESEARCH.md) and report the exact commit, environment, seed-level outputs and limitations in an issue. The existing result is a controlled simulation and has no independently reported replication here.
+The [MuJoCo selective-adaptation study](https://github.com/MonikaDvorackova/world-models-lab/blob/main/protocols/selective_adaptation.md) invites replication on held-out dynamics. Use the [research guide](https://github.com/MonikaDvorackova/world-models-lab/blob/main/RESEARCH.md) and report the exact commit, environment, seed-level outputs and limitations in [issue #15](https://github.com/MonikaDvorackova/world-models-lab/issues/15). The existing result is a controlled simulation and has no independently reported replication here.
