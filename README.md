@@ -17,6 +17,7 @@ Python · PyTorch · Rust · MuJoCo
 | [AIGov Core](https://github.com/AIGovDev/aigov-core) | Rust audit runtime and Python SDK; [architecture](https://github.com/AIGovDev/aigov-core/blob/main/ARCHITECTURE.md) · [smolagents demo](https://github.com/AIGovDev/aigov-core/blob/main/examples/integrations/huggingface/README.md#reproducible-smolagents-trusted-execution-demonstration) |
 | [Static Agent Verification](https://github.com/MonikaDvorackova/static-agent-verification-experiment) | Scoped AST analysis and comparison with Pysa and CodeQL; explicit UNKNOWN outcomes. |
 | [Agent Reliability Bench](https://github.com/MonikaDvorackova/agent-reliability-bench) | Deterministic tool-call reliability benchmark and [interactive demo](https://monikadvorackova.github.io/agent-reliability-bench/). |
+| [AI Agent Reliability from Scratch](https://github.com/MonikaDvorackova/ai-agent-reliability-from-scratch) | Seven runnable Python labs on authorization, execution and state verification. |
 
 ### A result to inspect
 
