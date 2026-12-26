@@ -16,13 +16,13 @@ Python · PyTorch · Rust · MuJoCo
 | [WorldConsistMem](https://github.com/MonikaDvorackova/worldconsistmem-experiments) | Cross-query consistency in synthetic worlds; [CPU reproduction guide](https://github.com/MonikaDvorackova/worldconsistmem-experiments/blob/main/RESEARCH.md) |
 | [AIGov Core](https://github.com/AIGovDev/aigov-core) | Rust audit runtime and Python SDK; [architecture](https://github.com/AIGovDev/aigov-core/blob/main/ARCHITECTURE.md) · [smolagents demo](https://github.com/AIGovDev/aigov-core/blob/main/examples/integrations/huggingface/README.md#reproducible-smolagents-trusted-execution-demonstration) |
 | [Static Agent Verification](https://github.com/MonikaDvorackova/static-agent-verification-experiment) | Scoped AST analysis and comparison with Pysa and CodeQL; explicit UNKNOWN outcomes. |
-| [AI Agent Reliability from Scratch](https://github.com/MonikaDvorackova/ai-agent-reliability-from-scratch) | Seven runnable Python labs on authorization, execution and state verification. |
+| [Agent Reliability Bench](https://github.com/MonikaDvorackova/agent-reliability-bench) | Deterministic tool-call reliability benchmark and [interactive demo](https://monikadvorackova.github.io/agent-reliability-bench/). |
 
 ### A result to inspect
 
 In a controlled, contact-free two-joint MuJoCo study, horizon-15 macro action accuracy was **79.42% fixed**, **93.91% always-adapt**, and **94.98% selective**. The paired selective vs always-adapt effect was 1.07 percentage points, with a conditional bootstrap interval of 0.22–2.02 points. The interval is conditional on three trained seeds and fixed regimes. Physical-robot generalization has not been established.
 
-[Protocol and limitations](https://github.com/MonikaDvorackova/world-models-lab/blob/main/protocols/selective_adaptation.md) · [Machine-readable report](https://github.com/MonikaDvorackova/world-models-lab/blob/main/results/selective_adaptation/report.json) · [Replication instructions](https://github.com/MonikaDvorackova/world-models-lab/blob/main/RESEARCH.md)
+[Protocol and limitations](https://github.com/MonikaDvorackova/world-models-lab/blob/main/protocols/selective_adaptation.md) · [Result chart](https://github.com/MonikaDvorackova/world-models-lab/blob/main/results/selective_adaptation/accuracy.svg) · [Machine-readable report](https://github.com/MonikaDvorackova/world-models-lab/blob/main/results/selective_adaptation/report.json) · [Replication instructions](https://github.com/MonikaDvorackova/world-models-lab/blob/main/RESEARCH.md)
 
 ## Open-source contributions
 
@@ -35,6 +35,6 @@ In a controlled, contact-free two-joint MuJoCo study, horizon-15 macro action ac
 
 ## Replication and collaboration
 
-Independent replications, negative results and focused research collaborations are welcome. For the MuJoCo study, please report the tested commit, environment, commands, per-seed results and limitations in a [project issue](https://github.com/MonikaDvorackova/world-models-lab/issues). For the consistency benchmark, see the [public replication discussion](https://huggingface.co/datasets/MonikaDvorackova/WorldConsistMem/discussions/1).
+Independent replications, negative results and focused research collaborations are welcome. For the MuJoCo study, please report the tested commit, environment, commands, per-seed results and limitations in [replication issue #15](https://github.com/MonikaDvorackova/world-models-lab/issues/15). For the consistency benchmark, see the [public replication discussion](https://huggingface.co/datasets/MonikaDvorackova/WorldConsistMem/discussions/1).
 
 [Full portfolio](PORTFOLIO.md) · [Engineering prototypes](ENGINEERING.md)
