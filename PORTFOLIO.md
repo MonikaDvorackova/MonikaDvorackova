@@ -60,3 +60,23 @@ For new experiments, record the exact commit, environment and dependency version
 ## Publication status
 
 See [research](https://github.com/MonikaDvorackova/research) and the [personal website](https://monikadvorackova.net). A software repository, submitted manuscript and accepted publication are different evidence types.
+
+## Selected upstream contributions
+
+| Project | Change |
+| --- | --- |
+| [Transformers #50950](https://github.com/huggingface/transformers/pull/50950) | Preserve UMT5 decoder scaling for untied checkpoints; regression tests. |
+| [LLVM/MLIR #240111](https://github.com/llvm/llvm-project/pull/240111) | Handle a missing ifunc resolver symbol. |
+| [CPython #160980](https://github.com/python/cpython/pull/160980) | Support path-like objects in fnmatch filters. |
+| [NeuralForecast #1734](https://github.com/Nixtla/neuralforecast/pull/1734) | RevIN denormalization stability; validation across three architectures. |
+| [Matplotlib #32575](https://github.com/matplotlib/matplotlib/pull/32575) | Non-finite tick handling. |
+| [Hugging Face Hub #5287](https://github.com/huggingface/huggingface_hub/pull/5287) | Reject write modes in streaming files. |
+
+## Publication links and status
+
+- [O’Reilly Radar author page](https://www.oreilly.com/people/monika-dvorackova/) — The Preservation Gap in the AI Stack.
+- What Decision Traces Establish in AI Moral-Reasoning Evaluation: A Claim–Evidence Taxonomy — MERe AI 2026 workshop contribution. See [research workspace](https://github.com/MonikaDvorackova/research) for research materials.
+
+## Independent replication
+
+The [MuJoCo selective-adaptation study](https://github.com/MonikaDvorackova/world-models-lab/blob/main/protocols/selective_adaptation.md) invites replication on held-out dynamics. Use the [research guide](https://github.com/MonikaDvorackova/world-models-lab/blob/main/RESEARCH.md) and report the exact commit, environment, seed-level outputs and limitations in an issue. The existing result is a controlled simulation and has no independently reported replication here.
