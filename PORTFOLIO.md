@@ -68,9 +68,21 @@ See [research](https://github.com/MonikaDvorackova/research) and the [personal w
 | [Transformers #50950](https://github.com/huggingface/transformers/pull/50950) | Preserve UMT5 decoder scaling for untied checkpoints; regression tests. |
 | [LLVM/MLIR #240111](https://github.com/llvm/llvm-project/pull/240111) | Handle a missing ifunc resolver symbol. |
 | [CPython #160980](https://github.com/python/cpython/pull/160980) | Support path-like objects in fnmatch filters. |
+| [NeuralForecast #1731](https://github.com/Nixtla/neuralforecast/pull/1731) | Correct multi-quantile loss normalization; regression tests. |
 | [NeuralForecast #1734](https://github.com/Nixtla/neuralforecast/pull/1734) | RevIN denormalization stability; validation across three architectures. |
 | [Matplotlib #32575](https://github.com/matplotlib/matplotlib/pull/32575) | Non-finite tick handling. |
 | [Hugging Face Hub #5287](https://github.com/huggingface/huggingface_hub/pull/5287) | Reject write modes in streaming files. |
+| [Touchdown #16](https://github.com/deepvariance/touchdown/pull/16), [#17](https://github.com/deepvariance/touchdown/pull/17), [#20](https://github.com/deepvariance/touchdown/pull/20), [#21](https://github.com/deepvariance/touchdown/pull/21) | Recognize justfile test recipes, Haskell test suites, and Terraform and Dart definitions. |
+| [Pencil Puzzles #47](https://github.com/emieks/pencil-puzzles/pull/47) | Correct combination masks for wide regions. |
+| [Pigment #7](https://github.com/SpeeNotPee/Pigment/pull/7) | Show read and parsing errors rather than treating them as missing configuration. |
+
+### Standards and integration documentation (merged)
+
+- [OWASP AISVS #1279](https://github.com/OWASP/AISVS/pull/1279) — control for model-repository code execution.
+- [OWASP AISVS #1280](https://github.com/OWASP/AISVS/pull/1280) — chat-template integrity and rendering controls.
+- [Inspect AI #7555](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7555) — add the independently packaged AIGov Inspect extension to Inspect's gallery. This is a documentation listing, not a change to Inspect's runtime.
+
+These are selected independently merged pull requests. A listing is not a technical endorsement or certification. Verification date: 29 December 2026.
 
 ## Publication links and status
 

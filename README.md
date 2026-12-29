@@ -1,8 +1,8 @@
 # Monika Dvořáčková
 
-**AI/ML Engineer · Research Engineering**
+**AI/ML Engineer · Open-Source Maintainer · Research Engineering**
 
-I build and evaluate learned dynamics and reliable AI agents. My work combines controlled experiments, reproducible ML systems and verifiable execution evidence.
+I maintain [AIGov Core](https://github.com/AIGovDev/aigov-core), open-source runtime authorization and evidence infrastructure for AI agents, and build reproducible ML experiments on model behavior and learned dynamics. My upstream contributions focus on implementation correctness, regression testing and developer tooling.
 
 Python · PyTorch · Rust · MuJoCo
 
@@ -14,7 +14,7 @@ Python · PyTorch · Rust · MuJoCo
 | --- | --- |
 | [World Models Lab](https://github.com/MonikaDvorackova/world-models-lab) | MuJoCo selective adaptation; [protocol](https://github.com/MonikaDvorackova/world-models-lab/blob/main/protocols/selective_adaptation.md) · [raw results](https://github.com/MonikaDvorackova/world-models-lab/blob/main/results/selective_adaptation/report.json) · [reproduce](https://github.com/MonikaDvorackova/world-models-lab/blob/main/RESEARCH.md) |
 | [WorldConsistMem](https://github.com/MonikaDvorackova/worldconsistmem-experiments) | Cross-query consistency in synthetic worlds; [CPU reproduction guide](https://github.com/MonikaDvorackova/worldconsistmem-experiments/blob/main/RESEARCH.md) |
-| [AIGov Core](https://github.com/AIGovDev/aigov-core) | Rust audit runtime and Python SDK; [architecture](https://github.com/AIGovDev/aigov-core/blob/main/ARCHITECTURE.md) · [smolagents demo](https://github.com/AIGovDev/aigov-core/blob/main/examples/integrations/huggingface/README.md#reproducible-smolagents-trusted-execution-demonstration) |
+| [AIGov Core](https://github.com/AIGovDev/aigov-core) | Runtime authorization, policy enforcement and verifiable execution evidence; [architecture](https://github.com/AIGovDev/aigov-core/blob/main/ARCHITECTURE.md) · [smolagents demo](https://github.com/AIGovDev/aigov-core/blob/main/examples/integrations/huggingface/README.md#reproducible-smolagents-trusted-execution-demonstration) |
 | [Static Agent Verification](https://github.com/MonikaDvorackova/static-agent-verification-experiment) | Scoped AST analysis and comparison with Pysa and CodeQL; explicit UNKNOWN outcomes. |
 | [Agent Reliability Bench](https://github.com/MonikaDvorackova/agent-reliability-bench) | Deterministic tool-call reliability benchmark and [interactive demo](https://monikadvorackova.github.io/agent-reliability-bench/). |
 | [AI Agent Reliability from Scratch](https://github.com/MonikaDvorackova/ai-agent-reliability-from-scratch) | Seven runnable Python labs on authorization, execution and state verification. |
@@ -27,10 +27,17 @@ In a controlled, contact-free two-joint MuJoCo study, horizon-15 macro action ac
 
 ## Open-source contributions
 
+Selected changes merged into independent upstream projects (not my own repositories):
+
 - [Transformers #50950](https://github.com/huggingface/transformers/pull/50950) — UMT5 decoder scaling for untied checkpoints.
 - [LLVM/MLIR #240111](https://github.com/llvm/llvm-project/pull/240111) — missing ifunc resolver symbol.
 - [CPython #160980](https://github.com/python/cpython/pull/160980) — path-like objects in fnmatch filters.
-- [NeuralForecast #1734](https://github.com/Nixtla/neuralforecast/pull/1734) — RevIN denormalization stability.
+- [NeuralForecast #1731](https://github.com/Nixtla/neuralforecast/pull/1731) and [#1734](https://github.com/Nixtla/neuralforecast/pull/1734) — quantile loss normalization and RevIN denormalization stability.
+- [Hugging Face Hub #5287](https://github.com/huggingface/huggingface_hub/pull/5287) — reject unsupported write modes in read-only streaming files.
+- [Matplotlib #32575](https://github.com/matplotlib/matplotlib/pull/32575) — reject non-finite tick locations with a clear error.
+- [Touchdown #16](https://github.com/deepvariance/touchdown/pull/16), [#17](https://github.com/deepvariance/touchdown/pull/17), [#20](https://github.com/deepvariance/touchdown/pull/20) and [#21](https://github.com/deepvariance/touchdown/pull/21) — Rust developer-tooling improvements for justfile/Haskell test discovery and Terraform/Dart code mapping.
+
+**AI assurance standards:** [OWASP AISVS #1279](https://github.com/OWASP/AISVS/pull/1279) and [#1280](https://github.com/OWASP/AISVS/pull/1280) — accepted controls for model-code execution and chat-template integrity. These are standards contributions, not product certification.
 
 [More contributions and publication status](PORTFOLIO.md#selected-upstream-contributions)
 
